@@ -26,8 +26,8 @@
   )
 
   set par(
-    leading: 6pt,
-    justify: true,
+    leading: 4pt,
+    justify: false,
   )
 
   show link: underline
