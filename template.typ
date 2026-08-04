@@ -93,7 +93,14 @@
     }
 
     if "urls" in info.general and info.general.urls != none {
+      let urlFormat = regex("http(?:s)?://")
+
       for url in info.general.urls {
+        assert(
+          url.starts-with(urlFormat),
+          message: "Expected url start with http:// or https://",
+        )
+
         generals.push(
           box(
             link(url)[#url.split("//").at(1)]
