@@ -116,7 +116,11 @@
       = Experience
 
       #for exp in info.experiences {
-        if ("organization" in exp and exp.organization != none) and ("location" in exp and exp.location != none) {
+        if (
+          "organization" in exp and exp.organization != none
+        ) and (
+          "location" in exp and exp.location != none
+        ) {
           block(
             width: 100%,
             breakable: true,
