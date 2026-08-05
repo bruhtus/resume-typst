@@ -141,7 +141,7 @@
             width: 100%,
             breakable: true,
             above: 0.4em,
-            below: 1em,
+            below: 0.7em,
             {
               let startDate = parseDate(position.startDate)
               let endDate = parseDate(position.endDate)
@@ -194,7 +194,7 @@
             width: 100%,
             breakable: true,
             above: 0.4em,
-            below: 1em,
+            below: 0.7em,
             {
               for hi in edu.highlights [
                 - #eval(hi, mode: "markup")
@@ -225,7 +225,7 @@
             width: 100%,
             breakable: true,
             above: 0.4em,
-            below: 1em,
+            below: 0.7em,
             {
               for hi in act.highlights [
                 - #eval(hi, mode: "markup")
@@ -255,7 +255,7 @@
           width: 100%,
           breakable: true,
           above: 0.4em,
-          below: 1em,
+          below: 0.7em,
           {
             for hi in project.highlights [
               - #eval(hi, mode: "markup")
