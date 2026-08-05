@@ -51,6 +51,7 @@
       upper(content.body)
       v(-1em)
       line(length: 100%, stroke: 1pt + black)
+      v(-0.2em)
     },
   )
 
