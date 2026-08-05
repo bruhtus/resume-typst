@@ -1,4 +1,4 @@
-#let info = yaml("info.yaml")
+#let info = yaml(sys.inputs.info)
 
 // Reference:
 // https://forum.typst.app/t/how-to-add-page-numbers-only-if-document-length-exceeds-one-page/5323/2

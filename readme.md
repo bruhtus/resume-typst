@@ -21,6 +21,12 @@ The default pdf name is `resume.pdf`, and we can change that by providing the
 make name='your-name-resume'
 ```
 
+The default information file is `info.yaml`, and we can change that by
+providing the `info` in the `make` command like this:
+```sh
+make info='new-info.yaml'
+```
+
 ## Resume info
 
 There's general info, like name, email, and urls. Other than general info,

@@ -25,4 +25,4 @@ $(typst):
 		$(archive_name)/typst
 
 $(result): $(template) $(info)
-	$(typst) compile $(template) $(result)
+	$(typst) compile --input info=$(info) $(template) $(result)
