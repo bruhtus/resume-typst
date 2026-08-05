@@ -35,22 +35,25 @@ experiences:
         startDate: 2023-07
         endDate: 2025-10
         highlights:
-          - 'Contributed simple SQL query composer using golang text template with pgx #link("https://bruhtus.github.io/posts/golang-simple-query-composer-with-text-template-and-pgx/")[\[blog post\]].'
-          - Contributed to the first microservice project at the company.
+          - 'Proposed simple SQL query composer using golang text template with pgx mechanism #link("https://bruhtus.github.io/posts/golang-simple-query-composer-with-text-template-and-pgx/")[\[blog post\]].'
+          - Created development utilities for the first microservice project.
+          - Fixed data pipeline for accounting application.
       - title: Product Engineer 1
         startDate: 2022-02
         endDate: 2023-06
         highlights:
+          - Provided guidance for frontend developer on backend and
+            infrastructure maintenance.
           - Maintained web application for tracking training activities as
             backend and infrastructure engineer.
-          - Helped migrating application from GraphQL to REST API.
+          - Handled application migration from GraphQL to REST API.
       - title: Product Engineer Intern
         startDate: 2021-11
         endDate: 2022-01
         highlights:
           - Improved docker compose file with named volumes to prevent
             unnecessary storage space increase.
-          - 'Contributed to mentoring process by suggesting to create notes about what we have learned #link("https://github.com/bruhtus/frontend-master-complete-intro-to-containers")[\[example notes\]].'
+          - 'Proposed to take notes about the topic being studied for mentoring process #link("https://github.com/bruhtus/frontend-master-complete-intro-to-containers")[\[example notes\]].'
 
 educations:
   - institution: Sepuluh Nopember Institute of Technology
