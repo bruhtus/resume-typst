@@ -144,7 +144,7 @@
               let startDate = parseDate(position.startDate)
               let endDate = parseDate(position.endDate)
 
-              text(style: "italic")[#position.title]
+              emph[#position.title]
               h(1fr)
 
               if startDate == endDate [
@@ -175,7 +175,7 @@
 
         block[
           *#edu.institution* #h(1fr) *#edu.location* \
-          #text(style: "italic")[#edu.degree]
+          #emph[#edu.degree]
           #h(1fr)
           #if startDate == endDate [
             #startDate
