@@ -22,7 +22,7 @@
   )
 
   set list(
-    spacing: 6pt,
+    spacing: 5pt,
   )
 
   set par(
