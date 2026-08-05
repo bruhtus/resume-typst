@@ -141,6 +141,7 @@ number after the `v` character. Like in release `v1.2.0`, the minor release
 number is `2`.
 
 - The patch release is for changing the item content, such as changing
-experience highlights. We can bump the patch release number every time we done
-that. The patch release number is the third number after the `v` character.
-Like in release `v1.2.3`, the patch release number is `3`.
+experience highlights, or changing the resume styling. We can bump the patch
+release number every time we done that. The patch release number is the third
+number after the `v` character. Like in release `v1.2.3`, the patch release
+number is `3`.
