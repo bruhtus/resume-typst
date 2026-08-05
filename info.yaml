@@ -27,7 +27,7 @@ experiences:
         startDate: 2026-03
         endDate: 2026-08
         highlights:
-          - '#link("https://lore.kernel.org/all/?q=f%3A%22robertus+diawan+chris%22")[Contributed clean up and bug fixes on linux kernel.]'
+          - 'Contributed clean up and bug fixes on linux kernel #link("https://lore.kernel.org/all/?q=f%3A%22robertus+diawan+chris%22")[\[lkml\]] #link("https://mentorship.lfx.linuxfoundation.org/project/53378ec5-48d7-4c49-a01f-8cbd3948db3d")[\[session\]].'
   - organization: Zero One Group
     location: Remote
     positions:
@@ -35,7 +35,7 @@ experiences:
         startDate: 2023-07
         endDate: 2025-10
         highlights:
-          - '#link("https://bruhtus.github.io/posts/golang-simple-query-composer-with-text-template-and-pgx/")[Contributed simple SQL query composer using golang text template with pgx (golang PostgreSQL driver).]'
+          - 'Contributed simple SQL query composer using golang text template with pgx #link("https://bruhtus.github.io/posts/golang-simple-query-composer-with-text-template-and-pgx/")[\[blog post\]].'
           - Contributed to the first microservice project at the company.
       - title: Product Engineer 1
         startDate: 2022-02
@@ -50,7 +50,7 @@ experiences:
         highlights:
           - Improved docker compose file with named volumes to prevent
             unnecessary storage space increase.
-          - 'Contributed to mentoring process by suggesting to create #link("https://github.com/bruhtus/frontend-master-complete-intro-to-containers")[notes] about what we have learned.'
+          - 'Contributed to mentoring process by suggesting to create notes about what we have learned #link("https://github.com/bruhtus/frontend-master-complete-intro-to-containers")[\[example notes\]].'
 
 educations:
   - institution: Sepuluh Nopember Institute of Technology
@@ -65,31 +65,31 @@ educations:
 activities:
   - name: Contribute to open source projects
     highlights:
-      - '#link("https://github.com/vim/vim/commit/25a736e323af9f5d22b3710ea9535a1a0dcf9a17")[Add all option for popup_during_fullscreen i3wm config syntax highlight in vim.]'
-      - '#link("https://github.com/tmux/tmux/issues/4719")[Bug report on tmux 3.6 pane_current_path race condition on systemd configuration.]'
-      - '#link("https://github.com/mihaifm/bufstop/pull/24")[Consistent window view in bufstop vim plugin.]'
+      - 'Add all option for popup_during_fullscreen i3wm config syntax highlight in vim #link("https://github.com/vim/vim/commit/25a736e323af9f5d22b3710ea9535a1a0dcf9a17")[\[link\]].'
+      - 'Bug report on tmux 3.6 pane_current_path race condition on systemd configuration #link("https://github.com/tmux/tmux/issues/4719")[\[link\]].'
+      - 'Consistent window view in bufstop vim plugin #link("https://github.com/mihaifm/bufstop/pull/24")[\[link\]].'
   - name: Live streaming programming experiment
     highlights:
-      - '#link("https://youtube.com/playlist?list=PL0Uvin-so_c_Vm7jjx9G8ZMsSxB7y-mzt")[Create simple pomodoro timer in golang.]'
-      - '#link("https://youtube.com/playlist?list=PL0Uvin-so_c9eXp_ugGp6V5U-QpdZq0C7")[Create simple lisp interpreter to learn C programming language.]'
+      - 'Create simple pomodoro timer in golang #link("https://youtube.com/playlist?list=PL0Uvin-so_c_Vm7jjx9G8ZMsSxB7y-mzt")[\[link\]].'
+      - 'Create simple lisp interpreter to learn C programming language #link("https://youtube.com/playlist?list=PL0Uvin-so_c9eXp_ugGp6V5U-QpdZq0C7")[\[link\]].'
 
 projects:
-  - name: '#link("https://github.com/bruhtus/sclisp")[sclisp]'
+  - name: 'sclisp #link("https://github.com/bruhtus/sclisp")[\[source\]]'
     highlights:
       - 'Simple lisp interpreter (based on #link("https://www.buildyourownlisp.com/")[Build Your Own Lisp book]).'
-  - name: '#link("https://github.com/bruhtus/simo")[simo]'
+  - name: 'simo #link("https://github.com/bruhtus/simo")[\[source\]]'
     highlights:
       - Simple pomodoro timer CLI for status line.
-  - name: '#link("https://github.com/bruhtus/snapshot-script")[snapshot-script]'
+  - name: 'snapshot-script #link("https://github.com/bruhtus/snapshot-script")[\[source\]]'
     highlights:
       - 'Simple shell script to make linux snapshot using rsync (inspired by #link("https://github.com/linuxmint/timeshift")[timeshift]).'
-  - name: '#link("https://github.com/bruhtus/pyv")[pyv]'
+  - name: 'pyv #link("https://github.com/bruhtus/pyv")[\[source\]]'
     highlights:
       - 'Minimalist python virtual environment management tool (inspired by #link("https://continuumio-docs.readthedocs-hosted.com/miniconda/")[miniconda]).'
-  - name: '#link("https://github.com/bruhtus/vim-possession")[vim-possession]'
+  - name: 'vim-possession #link("https://github.com/bruhtus/vim-possession")[\[source\]]'
     highlights:
       - 'Simple vim session management plugin (inspired by #link("https://github.com/tpope/vim-obsession")[vim-obsession]).'
-  - name: '#link("https://github.com/bruhtus/dotfiles/blob/master/.config/zsh/sdfm")[sdfm]'
+  - name: 'sdfm #link("https://github.com/bruhtus/dotfiles/blob/master/.config/zsh/sdfm")[\[source]\]'
     highlights:
       - Simple dotfiles management tool.
 
