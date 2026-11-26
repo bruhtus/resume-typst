@@ -19,7 +19,7 @@ experiences:
         startDate: 2025-10
         endDate: present
         highlights:
-          - Exploring low-level programming such as kernel development.
+          - Exploring low-level programming such as kernel development
   - organization: Linux Foundation
     location: Remote
     positions:
@@ -27,7 +27,7 @@ experiences:
         startDate: 2026-03
         endDate: 2026-08
         highlights:
-          - 'Contributed clean up and bug fixes on linux kernel #link("https://lore.kernel.org/all/?q=f%3A%22robertus+diawan+chris%22")[\[lkml\]] #link("https://mentorship.lfx.linuxfoundation.org/project/53378ec5-48d7-4c49-a01f-8cbd3948db3d")[\[session\]].'
+          - 'Contributed clean up and bug fixes on linux kernel #link("https://lore.kernel.org/all/?q=f%3A%22robertus+diawan+chris%22")[\[lkml\]] #link("https://mentorship.lfx.linuxfoundation.org/project/53378ec5-48d7-4c49-a01f-8cbd3948db3d")[\[session\]]'
   - organization: Zero One Group
     location: Remote
     positions:
@@ -35,25 +35,25 @@ experiences:
         startDate: 2023-07
         endDate: 2025-10
         highlights:
-          - 'Proposed simple SQL query composer using golang text template with pgx mechanism #link("https://bruhtus.github.io/posts/golang-simple-query-composer-with-text-template-and-pgx/")[\[blog post\]].'
-          - Created development utilities for the first microservice project.
-          - Fixed data pipeline for accounting application.
+          - 'Proposed simple SQL query composer using golang text template with pgx mechanism #link("https://bruhtus.github.io/posts/golang-simple-query-composer-with-text-template-and-pgx/")[\[blog post\]]'
+          - Created development utilities for the first microservice project
+          - Fixed data pipeline for accounting application
       - title: Product Engineer 1
         startDate: 2022-02
         endDate: 2023-06
         highlights:
           - Provided guidance for frontend developer on backend and
-            infrastructure maintenance.
+            infrastructure maintenance
           - Maintained web application for tracking training activities as
-            backend and infrastructure engineer.
-          - Handled application migration from GraphQL to REST API.
+            backend and infrastructure engineer
+          - Handled application migration from GraphQL to REST API
       - title: Product Engineer Intern
         startDate: 2021-11
         endDate: 2022-01
         highlights:
           - Improved docker compose file with named volumes to prevent
-            unnecessary storage space increase.
-          - 'Proposed to take notes about the topic being studied for mentoring process #link("https://github.com/bruhtus/frontend-master-complete-intro-to-containers")[\[example notes\]].'
+            unnecessary storage space increase
+          - 'Proposed to take notes about the topic being studied for mentoring process #link("https://github.com/bruhtus/frontend-master-complete-intro-to-containers")[\[example notes\]]'
 
 educations:
   - institution: Sepuluh Nopember Institute of Technology
@@ -68,33 +68,33 @@ educations:
 activities:
   - name: Contribute to open source projects
     highlights:
-      - 'Add all option for popup_during_fullscreen i3wm config syntax highlight in vim #link("https://github.com/vim/vim/commit/25a736e323af9f5d22b3710ea9535a1a0dcf9a17")[\[link\]].'
-      - 'Bug report on tmux 3.6 pane_current_path race condition on systemd configuration #link("https://github.com/tmux/tmux/issues/4719")[\[link\]].'
-      - 'Consistent window view in bufstop vim plugin #link("https://github.com/mihaifm/bufstop/pull/24")[\[link\]].'
+      - 'Add all option for popup_during_fullscreen i3wm config syntax highlight in vim #link("https://github.com/vim/vim/commit/25a736e323af9f5d22b3710ea9535a1a0dcf9a17")[\[link\]]'
+      - 'Bug report on tmux 3.6 pane_current_path race condition on systemd configuration #link("https://github.com/tmux/tmux/issues/4719")[\[link\]]'
+      - 'Consistent window view in bufstop vim plugin #link("https://github.com/mihaifm/bufstop/pull/24")[\[link\]]'
   - name: Live streaming programming experiment
     highlights:
-      - 'Create simple pomodoro timer in golang #link("https://youtube.com/playlist?list=PL0Uvin-so_c_Vm7jjx9G8ZMsSxB7y-mzt")[\[link\]].'
-      - 'Create simple lisp interpreter to learn C programming language #link("https://youtube.com/playlist?list=PL0Uvin-so_c9eXp_ugGp6V5U-QpdZq0C7")[\[link\]].'
+      - 'Create simple pomodoro timer in golang #link("https://youtube.com/playlist?list=PL0Uvin-so_c_Vm7jjx9G8ZMsSxB7y-mzt")[\[link\]]'
+      - 'Create simple lisp interpreter to learn C programming language #link("https://youtube.com/playlist?list=PL0Uvin-so_c9eXp_ugGp6V5U-QpdZq0C7")[\[link\]]'
 
 projects:
   - name: 'sclisp #link("https://github.com/bruhtus/sclisp")[\[source\]]'
     highlights:
-      - 'Simple lisp interpreter (based on #link("https://www.buildyourownlisp.com/")[Build Your Own Lisp book]).'
+      - 'Simple lisp interpreter (based on #link("https://www.buildyourownlisp.com/")[Build Your Own Lisp book])'
   - name: 'simo #link("https://github.com/bruhtus/simo")[\[source\]]'
     highlights:
-      - Simple pomodoro timer CLI for status line.
+      - Simple pomodoro timer CLI for status line
   - name: 'snapshot-script #link("https://github.com/bruhtus/snapshot-script")[\[source\]]'
     highlights:
-      - 'Simple shell script to make linux snapshot using rsync (inspired by #link("https://github.com/linuxmint/timeshift")[timeshift]).'
+      - 'Simple shell script to make linux snapshot using rsync (inspired by #link("https://github.com/linuxmint/timeshift")[timeshift])'
   - name: 'pyv #link("https://github.com/bruhtus/pyv")[\[source\]]'
     highlights:
-      - 'Minimalist python virtual environment management tool (inspired by #link("https://continuumio-docs.readthedocs-hosted.com/miniconda/")[miniconda]).'
+      - 'Minimalist python virtual environment management tool (inspired by #link("https://continuumio-docs.readthedocs-hosted.com/miniconda/")[miniconda])'
   - name: 'vim-possession #link("https://github.com/bruhtus/vim-possession")[\[source\]]'
     highlights:
-      - 'Simple vim session management plugin (inspired by #link("https://github.com/tpope/vim-obsession")[vim-obsession]).'
+      - 'Simple vim session management plugin (inspired by #link("https://github.com/tpope/vim-obsession")[vim-obsession])'
   - name: 'sdfm #link("https://github.com/bruhtus/dotfiles/blob/master/.config/zsh/sdfm")[\[source]\]'
     highlights:
-      - Simple dotfiles management tool.
+      - Simple dotfiles management tool
 
 skills:
   - '*Languages*: Bahasa indonesia (Native speaker), English (Professional working proficiency)'
