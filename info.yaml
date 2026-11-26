@@ -27,7 +27,7 @@ experiences:
         startDate: 2026-03
         endDate: 2026-08
         highlights:
-          - 'Contributed clean up and bug fixes on linux kernel #link("https://lore.kernel.org/all/?q=f%3A%22robertus+diawan+chris%22")[\[lkml\]] #link("https://mentorship.lfx.linuxfoundation.org/project/53378ec5-48d7-4c49-a01f-8cbd3948db3d")[\[session\]]'
+          - 'Contributed clean up and bug fixes on linux kernel #link("https://github.com/bruhtus/lkmp-report/blob/master/report.pdf")[\[report\]] #link("https://bruhtus.github.io/posts/lkmp-journey/")[\[blog post\]]'
   - organization: Zero One Group
     location: Remote
     positions:
