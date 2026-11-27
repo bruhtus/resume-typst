@@ -77,7 +77,7 @@ activities:
       - 'Create simple lisp interpreter to learn C programming language #link("https://youtube.com/playlist?list=PL0Uvin-so_c9eXp_ugGp6V5U-QpdZq0C7")[\[link\]]'
   - name: Conference talk
     highlights:
-      - 'Kickstart Linux Kernel Contribution by Fixing Coverity Issue - OpenSUSE.Asia Summit 2026 #link("https://youtu.be/N5fezZ4lKHM?si=pjxGmrMAjljp30r3")[\[recording\]]'
+      - 'Kickstart Linux Kernel Contribution by Fixing Coverity Issue - openSUSE.Asia Summit 2026 #link("https://youtu.be/N5fezZ4lKHM?si=pjxGmrMAjljp30r3")[\[recording\]]'
 
 projects:
   - name: 'sclisp #link("https://github.com/bruhtus/sclisp")[\[source\]]'
